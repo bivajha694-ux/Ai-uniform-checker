@@ -1,0 +1,29 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyTorch / YOLO weights (large binary files)
+*.pt
+*.onnx
+*.engine
+
+# Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+
+# Streamlit config / cache
+.streamlit/
+
+# OS-generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# Temporary outputs / test runs
+runs/
+*.log
+
